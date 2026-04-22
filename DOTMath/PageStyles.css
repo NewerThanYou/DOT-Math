@@ -1,0 +1,10 @@
+p{
+    white-space: pre-line;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 25px;
+}
+
+body {
+    background-color: rgb(101, 183, 255);
+}

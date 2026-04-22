@@ -1,0 +1,38 @@
+<head>
+  <link rel="stylesheet" href="styles.css">
+  
+</head>
+
+
+
+<script>
+function filterByName(event) {
+  const searchTerm = event.target.value.trim().toLowerCase();
+  const listItems = document.querySelectorAll("ul#list li");
+
+  listItems.forEach(function(item) {
+    item.style.display = 'revert';
+
+    if (!item.innerText.toLowerCase().includes(searchTerm)) {
+      item.style.display = 'none';
+    }
+  })
+}
+</script>
+
+<center>
+<h1 style="font-size: 200px; color: white;">DOTMath</h1>
+
+<input
+style="width: 200px; text-align: center;"
+placeholder="Type Here"
+type="search"
+oninput="filterByName(event)"
+>
+
+<ul id="list">
+    <li><a href="Adding_PAGE.html">Adding</a></li>
+    <li><a href="Subtracting_PAGE.html">Subtracting</a></li>
+    <li><a href="Multipliying_PAGE.html">Multipliying</a></li>
+</ul>
+</center>
